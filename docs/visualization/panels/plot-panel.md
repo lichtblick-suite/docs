@@ -38,9 +38,13 @@ Plot series legend.
 | --- | --- |
 | Default Value | Selects the default value for x-axis. Can also be defined individually for each series |
 | Show labels | Option to select if the values are shown, or not, near the y-axis |
-| Min | Minimum value for y-axis |
-| Max | Maximum value for y-axis |
-| Range (seconds) | For time series data, selects the time interval of data that will be shown after the current playback point |
+| Time window | For timestamp x-axis, selects how the visible time range is defined:<br/><ul><li>**Fixed:** shows the range set by Min and Max</li><li>**Sliding:** shows a window that moves with the playback time</li></ul> |
+| Min | Minimum value for x-axis. Available with a Fixed time window or a non-timestamp x-axis |
+| Max | Maximum value for x-axis. Available with a Fixed time window or a non-timestamp x-axis |
+| Window size (s) | Sliding time window only. Duration, in seconds, of the data shown in the window. Defaults to 10 seconds |
+| Playhead position | Sliding time window only. Position of the playback time in the window:<br/><ul><li>**Center:** shows the same amount of time before and after the playback time</li><li>**Right:** shows only the time leading up to the playback time</li></ul> |
+
+Panning or zooming a plot with a sliding time window stops it from following the playback time. Use **Reset view** to follow it again.
 
 ### Series
 
