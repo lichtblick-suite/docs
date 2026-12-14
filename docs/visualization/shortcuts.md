@@ -6,7 +6,7 @@ Use keyboard shortcuts to efficiently navigate the Lichtblick visualization inte
 
 | Shortcut               | Action                |
 | ---------------------- | --------------------- |
-| Space                  | Pause or play         |
+| Space                  | Pause or play. For [live data](../connecting-to-data/live-data.md#pausing-live-data), pause or resume |
 | ←                      | Seek backward 100ms\* |
 | →                      | Seek forward 100ms\*  |
 | Shift ←                | Seek backward 10ms    |

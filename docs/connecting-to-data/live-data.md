@@ -26,6 +26,26 @@ When connecting to a live robotics stack, each connection will have different ca
 | **Call services**           | ✓                      | ✓         |       |
 | **Call actions**            |                        |           |       |
 | **Read and set parameters** | ✓                      |           | ✓     |
+| **Pause live data**         | ✓                      | ✓         | ✓     |
+
+## Pausing live data
+
+When you connect to a live data source, a bar at the bottom of the workspace shows whether the data is **Live** or **Paused**.
+
+![Live data bar in the paused state, with the Resume live data button](images/pause-live-data.png)
+
+Click **Pause live data**, or press `Space`, to freeze all panels at the current frame so you can inspect it. Click **Resume live data**, or press `Space` again, to continue.
+
+While the data is paused:
+
+- Lichtblick discards incoming messages, so panels keep showing the frame from the moment you paused.
+- The current time stays frozen.
+- The connection stays open, so you can still publish messages, call services, and read or set parameters.
+- Message counts and frequencies in the **Topics** sidebar stop updating.
+
+When you resume, Lichtblick jumps back to the live data. Messages received while paused are not replayed, so time-based panels such as the [Plot panel](../visualization/panels/plot-panel.md) show a gap for the paused period.
+
+Pausing is available for Foxglove WebSocket, Rosbridge, ROS 1, and Velodyne connections. Live data sources do not support seeking.
 
 ## Cross-Origin Resource Sharing (CORS) setup
 
