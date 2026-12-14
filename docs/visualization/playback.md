@@ -33,6 +33,10 @@ Certain Lichtblick panels, such as the Plot and Map panels, benefit from accessi
 
 Even panels that primarily display the latest data, such as the 3D panel, take advantage of preloaded data for precise rendering. For example, the 3D visualization panel preloads transformation messages to correctly position objects in a unified coordinate frame. In robotics, multiple reference frames (e.g., robotic arm joints, autonomous vehicle sensors) must be aligned for accurate visualization. Preloading ensures that Lichtblick has access to all necessary transform data, preventing inconsistencies in rendering dynamic robotic systems.
 
+## Live Data
+
+Live data sources, such as Foxglove WebSocket, Rosbridge, ROS 1, and Velodyne connections, do not support seeking. You can pause and resume them to inspect a frame. See [Pausing live data](../connecting-to-data/live-data.md#pausing-live-data).
+
 ## Shortcuts
 
-`Space` - pause or play<br/> `shift` + ⬅️ - seek backward 10ms <br/> `shift` + ➡️ - seek forward 10 ms <br/> ⬅️ - seek backward 100ms <br/> ➡️ - seek forward 100ms <br/> `Alt` + ⬅️ - seek backward 500ms <br/> `Alt` + ➡️ - seek forward 500ms
+`Space` - pause or play (pause or resume for live data)<br/> `shift` + ⬅️ - seek backward 10ms <br/> `shift` + ➡️ - seek forward 10 ms <br/> ⬅️ - seek backward 100ms <br/> ➡️ - seek forward 100ms <br/> `Alt` + ⬅️ - seek backward 500ms <br/> `Alt` + ➡️ - seek forward 500ms
