@@ -6725,13 +6725,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"docusaurus-plugin-copy-page-button@npm:^0.8.6":
-  version: 0.8.6
-  resolution: "docusaurus-plugin-copy-page-button@npm:0.8.6"
+"docusaurus-plugin-copy-page-button@npm:^0.8.7":
+  version: 0.8.7
+  resolution: "docusaurus-plugin-copy-page-button@npm:0.8.7"
   peerDependencies:
     "@docusaurus/core": ^3.0.0
     react: ^18.0.0 || ^19.0.0
-  checksum: 0a9c7ec1c86c33f4307153b5afb84ea118ecb454cf31df5ab78af85d974d238c447da203cd4a4c6e593214e96c47f853708b4e413a53bfafec9ec78d6b836a29
+  checksum: 48c9b5cfa0e33b641632b64d636035d484910584d32d61349f68e9aaa7bc6628a644577a5e3f0badce0dd91eb1cb9e22c9cfbb0fdd4b804f8c43669809ec9a9d
   languageName: node
   linkType: hard
 
@@ -8966,7 +8966,7 @@ __metadata:
     "@docusaurus/types": 3.10.2
     "@mdx-js/react": ^3.1.1
     clsx: ^2.0.0
-    docusaurus-plugin-copy-page-button: ^0.8.6
+    docusaurus-plugin-copy-page-button: ^0.8.7
     docusaurus-plugin-llms: ^0.6.0
     husky: ^9.1.7
     markdownlint-cli2: ^0.24.2
