@@ -9,7 +9,7 @@ keywords: [state transitions, discrete values, timeline, bool, string, integer, 
 
 The State Transitions panel tracks how discrete values evolve throughout a recording. It renders a horizontal timeline bar for each configured series, highlighting the moments when values change. This makes it straightforward to spot state shifts and correlate them with other events during playback.
 
-Configure series using [message path syntax](../message-path-syntax.md). Supported value types include `bool`, `string`, and all integer types (`int8` through `uint64`).
+Configure series using [message path syntax](../message-path-syntax.md), including integer [math expressions](../message-path-syntax.md#math-operations-and-expressions) such as `/status.code % 10`. Supported value types include `bool`, `string`, and all integer types (`int8` through `uint64`).
 
 ![State Transitions panel](./images/state-transitions.png)
 

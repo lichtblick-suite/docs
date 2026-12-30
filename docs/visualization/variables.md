@@ -22,7 +22,11 @@ Panels that support message path syntax—such as **Raw Messages**, **Indicator*
 
 1. Create a variable named `my_ID` in the **Variables** tab and set its value to `101`.
 2. In a **Raw Messages** panel, use the path `/my_objects.objects[:]{id==$my_ID}` to inspect the object with `id == 101`.
-3. In a **Plot** panel, add `/my_objects.objects[:]{id==$my_ID}.velocity` as the y-axis value to plot the velocity of the selected object.
+3. In a **Plot** panel, add `/my_objects.objects[:]{id==$my_ID}.velocity` (or an inline expression such as `/my_objects.objects[:]{id==$my_ID}.velocity * 3.6`) as the y-axis value to plot the velocity of the selected object.
+
+:::note
+Variables can be used inside array slices and filters within [message path expressions](./message-path-syntax.md#math-operations-and-expressions), but cannot be used directly as standalone math operands (such as `/velocity * $scale`).
+:::
 
 ### In User Scripts
 

@@ -25,7 +25,7 @@ Users can define custom filters using logical expressions to isolate specific pa
 - **Logical operators**, e.g., `fields[:]{offset<5}`
 - **Global variables**, such as `$last`, `$index`, or other runtime context helpers
 
-Filters are written in a JavaScript-like syntax, parsed and validated in real time.
+Filters are written in [message path syntax](../message-path-syntax.md) and validated in real time. You can also enter [inline math expressions](../message-path-syntax.md#math-operations-and-expressions) (such as `/wheel.speed * 3.6` or `abs(/motor.cmd - /motor.meas)`) to inspect computed values directly or compare them in **Diff mode**.
 
 ![Raw messages filtering](./images/raw-messages-filtering.png)
 

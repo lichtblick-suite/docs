@@ -61,7 +61,7 @@ To remove a series from the Panel you use the `x`, next to each data series, lik
 
 ![Plot panel series](./images/plot-panel-series.png)
 
-To enter the data you wanna plot use the message path syntax, `Lichtblick` will also show suggestions that exits on the topics available.
+To enter the data you want to plot, use [message path syntax](../message-path-syntax.md). Lichtblick suggests matching topics and fields as you type. Series paths also support [inline math operations and functions](../message-path-syntax.md#math-operations-and-expressions)—such as `/odom.twist.twist.linear.x * 3.6`, `sqrt(/vel.x ** 2 + /vel.y ** 2)`, `(/odom.pose.pose.position.x).derivative()`, or constant reference lines like `9.81`. Non-finite results (`NaN` and `±Infinity`) render as gaps in the plotted line.
 
 You can also hover the plot to see the details in a tooltip. A vertical bar will appear, as well as a yellow marker on the playback timeline. If clicked the playback will jump to that point on the timeline.
 

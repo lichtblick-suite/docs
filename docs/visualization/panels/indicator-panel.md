@@ -10,7 +10,7 @@ The Indicator Panel in Lichtblick displays a color-coded label to indicate thres
 
 | Field | Description                                  |
 | ----- | -------------------------------------------- |
-| Data  | Message path to the data                     |
+| Data  | [Message path](../message-path-syntax.md) or [math expression](../message-path-syntax.md#math-operations-and-expressions) to evaluate |
 | Style | Style of indicator (`Bulb` or `Background`)  |
 
 ### Rules (first matching rule wins)
